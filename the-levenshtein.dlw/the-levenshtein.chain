@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1678
+slug  : the-levenshtein
+seal  : 4b7fa5ca42e0c76f2eba7efbd89bcd65ded13bf356cacb467390a150f1ff50e7
+prev  : be21f88f5c52e4c305cdf1cf91b0d2ffa11676b87d991e94876e1ac35518ca91
+link  : f3099242739c812df177ac3ae2a0a5aa4721126ccd17f3ffb9e0c02ff512d8e9
+head  : 4d482e0ffe7ef7dd88e58830abf7f27d984f45b37b34afeb7375b0df3a8fdfca
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
